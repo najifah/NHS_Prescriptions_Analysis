@@ -1,0 +1,58 @@
+-- Get the first 5 rows from the prescriptions table
+
+SELECT *
+FROM prescriptions
+LIMIT 5;
+
+
+-- Get the total number of records, number of unique GP practices, number of unique medicines, and total spending 
+
+SELECT
+    COUNT(*) AS total_records,
+    COUNT(DISTINCT practice) AS gp_practices,
+    COUNT(DISTINCT bnf_name) AS unique_medicines,
+    SUM(act_cost) AS total_spending
+FROM prescriptions;
+
+
+-- Get the top 3 most prescribed medicines by quantity
+
+SELECT drug_name, SUM(quantity) AS total_quantity
+FROM prescriptions
+GROUP BY drug_name
+ORDER BY total_quantity DESC
+LIMIT 3;
+
+
+-- Get the top 5 most expensive medicines by total cost
+
+SELECT bnf_name,
+       SUM(act_cost) AS total_cost
+FROM prescriptions
+GROUP BY bnf_name
+ORDER BY total_cost DESC
+LIMIT 5;
+
+
+-- Get the top 5 prescribing GP practices 
+
+SELECT practice, SUM(items) AS total_prescriptions
+FROM prescriptions
+GROUP BY practice
+ORDER BY total_prescriptions DESC
+LIMIT 5;
+
+-- Get the top 3 most prescribed medicines that have a total quantity between 50 and 1000 (excluding extreme outliers), ordered by total cost
+
+SELECT bnf_name,
+       SUM(items) AS total_items,
+       SUM(act_cost) AS total_cost
+FROM prescriptions
+GROUP BY bnf_name
+HAVING SUM(items) BETWEEN 50 AND 1000
+ORDER BY total_cost DESC
+LIMIT 3;
+
+-- view all records in the table 
+SELECT *
+FROM PRESCRIPTIONS

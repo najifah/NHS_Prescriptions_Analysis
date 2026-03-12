@@ -1,0 +1,36 @@
+This dataset contains over 10 million prescription records, 
+representing approximately £684 million in NHS drug spendature
+in July 2016. The scale of the data highlights the scale and 
+complexity of the prescribing activity across national healthcare 
+systems, over a short time period.
+
+The analysis shows that prescribing activity is highly concentrated
+around a small number of medicines. A fewmedications account for a 
+majority of total prescriptions, with the most frequently prescribed
+drug appearing over 2.2 million times within the dataset. This 
+reflects the nature of NHS routine prescriptions, where commonly used 
+treatments are issued repeatedly across thousands of GP practices.
+
+Although prescription volume is concentrated in a small group of 
+medications, the same is not always true for spending. Some 
+medicines appear far less frequently but account for a 
+disproportionately large share of total NHS expenditure. 
+For instance, several drugs with fewer than 1,000 prescriptions 
+still generated hundreds of thousands of pounds in total cost, 
+suggesting these are likely high-cost or rare disease treatments.
+
+Within the GP practices, prescribing activity also varies significantly.
+The highest-volume GP practices in the dataset dispensed over 
+80,000 prescription units in a single month, demonstrating how 
+prescribing demand differs across healthcare providers. This 
+variation could reflect differences in patient population size 
+or demographics.
+
+Overall, the data highlights three key patterns in NHS prescribing:
+- A small number of medicines dominate prescription volume
+- Some low-volume drugs drive disproportionately high costs
+- Prescribing activity varies widely between GP practices
+
+These findings demonstrate how large healthcare datasets can be 
+analysed using SQL to identify prescribing trends and cost patterns 
+across healthcare providers.

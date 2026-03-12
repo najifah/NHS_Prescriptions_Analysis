@@ -1,0 +1,11 @@
+--  This file contains the SQL schema for the prescriptions table in the sq1 database. 
+
+CREATE TABLE prescriptions (
+    practice TEXT,
+    bnf_code TEXT,
+    bnf_name TEXT,
+    items INTEGER,
+    nic REAL,
+    act_cost REAL,
+    quantity INTEGER
+);

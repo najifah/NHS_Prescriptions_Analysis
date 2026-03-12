@@ -1,0 +1,29 @@
+-- NHS Prescription Data Analysis
+
+This project analyses NHS prescription data from England using SQL to explore prescribing patterns and healthcare spending.
+The primary aim was to develop practical experience working with SQL and large structured datasets, while exploring 
+prescribing patterns and healthcare spending across GP practices.
+
+
+Project Goals:
+- Practise analysing large healthcare datasets
+- Use SQL queries to identify insights
+- Explore patterns in prescription volume and drug spending
+
+Dataset Overview:
+- 10,154,513 prescription records analysed
+- 9,833 GP practices represented
+- 19,502 distinct medications
+- £683,929,393 total NHS drug spending in July 2016
+
+Skills Acquired:
+- SQL data analysis
+- Working with large datasets (10M+ records)
+- Aggregation queries (SUM, GROUP BY, COUNT)
+- Generating insights from structured healthcare data
+
+Tools Used:
+- SQL (SQLite)
+- DB Browser for SQLite
+- VS Code
+- Public NHS prescribing dataset (Kaggle)
